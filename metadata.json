@@ -1,0 +1,6 @@
+{
+  "name": "MGTrack",
+  "description": "Real-time fleet GPS tracking, geofencing, and LPG delivery operations workspace.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
